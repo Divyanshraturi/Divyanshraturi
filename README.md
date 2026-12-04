@@ -158,7 +158,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/divyansh-raturi-a348a3427/">
 <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
 </a>
 
