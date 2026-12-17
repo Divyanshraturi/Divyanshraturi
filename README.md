@@ -202,9 +202,6 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 </div>
 
 
-
-### ✨ STAY CURIOUS. KEEP BUILDING.
-
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D9FF,50:8B5CF6,100:050816&height=120&section=footer&animation=twinkling" width="100%" />
 
 <sub>BUILD ✳ LEARN ✳ EXPERIMENT ✳ REPEAT</sub>
