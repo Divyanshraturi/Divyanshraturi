@@ -161,13 +161,15 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-## 🎯 THE LONG-TERM MISSIN
+## 🎯 THE LONG-TERM MISSION
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=900&height=100&lines=बुनियादी+ज्ञान+में+महारत+हासिल+करना;बुद्धिमान+AI+सिस्टम+बनाना;ओपन+सोर्स+में+योगदान+देना;AI+की+सीमाओं+को+आगे+बढ़ाना;निरंतर+सीखना+और+आगे+बढ़ना;नई+खोज+करना+और+नए+आयाम+स्थापित+करना;असंभव+को+संभव+बनाने+का+प्रयास+करना;Master+the+fundamentals,+build+the+future;Think+deeply,+research+fearlessly,+innovate+boldly;Dream+big,+code+hard,+make+an+impact" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=900&height=60&lines=MASTER+THE+FUNDAMENTALS;BUILD+INTELLIGENT+SYSTEMS;CONTRIBUTE+TO+OPEN+SOURCE;PUSH+THE+BOUNDARIES+OF+AI;LEARN+CONTINUOUSLY,+GROW+FEARLESSLY;TURN+IDEAS+INTO+INNOVATION;EXPLORE+THE+UNKNOWN,+CREATE+THE+FUTURE;THINK+DEEPLY,+BUILD+BOLDLY;DREAM+BIG,+CODE+HARD;MAKE+AN+IMPACT+THAT+MATTERS" />
 
 </div>
+
+
 i want oin hindi text
 - Want to Become an AI researcher.
 - Develop deep expertise in Computer Science and Mathematics.
