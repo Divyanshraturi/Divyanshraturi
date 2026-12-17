@@ -115,8 +115,6 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ## 🚀 PROJECT LAB
 
-## 🚀 PROJECT LAB
-
 <div align="center">
 
 <a href="https://github.com/Divyanshraturi?tab=stars">
