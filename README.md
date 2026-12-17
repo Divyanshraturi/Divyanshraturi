@@ -183,15 +183,23 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ## 🤝 CONNECT WITH ME
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Divyanshraturi](https://github.com/Divyanshraturi)">   \<img src="[https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://www.linkedin.com/in/divyansh-raturi-a348a3427/](https://www.linkedin.com/in/divyansh-raturi-a348a3427/)">   \<img src="[https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF](https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge\&logo=linkedin\&logoColor=00D9FF)" /> \</a> \<a href="mailto\:divyanshraturi007\@gmail.com">   \<img src="[https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" /> \</a> \<a href="[https://www.instagram.com/YOUR_USERNAME/](https://www.instagram.com/YOUR_USERNAME/)">   \<img src="[https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F](https://img.shields.io/badge/INSTAGRAM-0d1117?style=for-the-badge\&logo=instagram\&logoColor=E4405F)" /> \</a>
+<a href="https://github.com/Divyanshraturi">
+  <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/divyansh-raturi-a348a3427/">
+  <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
+</a>
+<a href="mailto:divyanshraturi007@gmail.com">
+  <img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
 **Let's connect, collaborate, and build something impactful.**
 
-\</div>
+</div>
 
 
 ### ✨ STAY CURIOUS. KEEP BUILDING.
