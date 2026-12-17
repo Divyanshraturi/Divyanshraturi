@@ -117,10 +117,6 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 <div align="center">
 
-## 🚀 PROJECT LAB
-
-<div align="center">
-
 ### ⭐ MY STARRED PROJECTS
 
 <a href="https://github.com/Divyanshraturi?tab=stars">
@@ -173,11 +169,11 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 </div>
 
-- Become an exceptional AI researcher.
+- Want to Become an AI researcher.
 - Develop deep expertise in Computer Science and Mathematics.
 - Contribute to impactful open-source projects.
 - Build products that solve real-world problems.
-- Pursue world-class research opportunities.
+- Want to pursue research opportunities in AI/ML.
 
 ---
 
