@@ -181,25 +181,30 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
+
 ## 🤝 CONNECT WITH ME
 
 <div align="center">
 
-<a href="https://github.com/Divyanshraturi">
-  <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/divyansh-raturi-a348a3427/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
-</a>
-<a href="mailto:divyanshraturi007@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
+  <a href="https://github.com/Divyanshraturi">
+    <img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/divyansh-raturi-a348a3427/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
+  </a>
+  <a href="mailto:divyanshraturi007@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+  </a>
+  <a href="https://leetcode.com/u/DivyanshRaturi/">
+    <img src="https://img.shields.io/badge/LEETCODE-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
+  </a>
 
-<br/><br/>
+  <br/><br/>
 
-**Let's connect, collaborate, and build something impactful.**
+  **Let's connect, collaborate, and build something impactful.**
 
 </div>
+
 
 
 ### ✨ STAY CURIOUS. KEEP BUILDING.
