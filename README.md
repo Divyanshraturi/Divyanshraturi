@@ -115,10 +115,12 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ## 🚀 PROJECT LAB
 
+## 🚀 PROJECT LAB
+
 <div align="center">
 
-<a href="https://github.com/Divyanshraturi?tab=repositories">
-<img src="https://www.linkedin.com/in/divyansh-raturi-a348a3427/" />
+<a href="https://github.com/Divyanshraturi?tab=stars">
+  <img src="https://img.shields.io/badge/⭐_My_Starred_Projects-Explore-black?style=for-the-badge&logo=github" />
 </a>
 
 <br/><br/>
