@@ -117,11 +117,33 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 <div align="center">
 
+## 🚀 PROJECT LAB
+
+<div align="center">
+
+### ⭐ MY STARRED PROJECTS
+
 <a href="https://github.com/Divyanshraturi?tab=stars">
-  <img src="https://img.shields.io/badge/⭐_My_Starred_Projects-Explore-black?style=for-the-badge&logo=github" />
+  Explore All My Starred Repositories →
 </a>
 
-<br/><br/>
+</div>
+
+---
+
+### 🔥 Featured Projects
+
+| Project | Description |
+|---|---|
+| Project 1 | Divyanshraturi / Youtube_web |
+| Project 2 | Divyanshraturi / AeroGo |
+| Project 3 | Divyanshraturi / Insta_Web_Dev- |
+| Project 4 | Divyanshraturi / WhatsApp_Web_Dev |
+| Project 5 | Divyanshraturi / Google_web |
+| Project 7 | Divyanshraturi / TravelMate |
+
+
+<div align="center">
 
 **Ideas → Experiments → Projects → Impact**
 
