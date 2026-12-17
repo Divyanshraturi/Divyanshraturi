@@ -94,6 +94,13 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 </div>
 
 ---
+
+### 🏆 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harshini-Gittech&theme=github_dark" width="85%" alt="Harshini's GitHub Profile Details">
+</p>
+---
 ## 🐍 CONTRIBUTION MATRIX
 
 <div align="center">
