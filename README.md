@@ -165,7 +165,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=850&height=60&lines=बुनियादी+ज्ञान+में+महारत+हासिल+करना;बुद्धिमान+AI+सिस्टम+बनाना;ओपन+सोर्स+में+योगदान+देना;AI+की+सीमाओं+को+आगे+बढ़ाना;निरंतर+सीखना,+निरंतर+आगे+बढ़ना;नई+खोज+करना,+नए+आयाम+स्थापित+करना;असंभव+को+संभव+बनाने+का+प्रयास+करना" />
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+Devanagari&weight=600&size=19&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=900&height=100&lines=बुनियादी+ज्ञान+में+महारत+हासिल+करना;बुद्धिमान+AI+सिस्टम+बनाना;ओपन+सोर्स+में+योगदान+देना;AI+की+सीमाओं+को+आगे+बढ़ाना;निरंतर+सीखना+और+आगे+बढ़ना;नई+खोज+करना+और+नए+आयाम+स्थापित+करना;असंभव+को+संभव+बनाने+का+प्रयास+करना" />
 
 </div>
 
