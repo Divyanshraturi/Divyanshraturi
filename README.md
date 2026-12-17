@@ -103,14 +103,6 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 ---
 ## 🐍 CONTRIBUTION MATRIX
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshini-Gittech/Harshini-Gittech/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshini-Gittech/Harshini-Gittech/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Harshini-Gittech/Harshini-Gittech/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
-
-
 ![snake](https://github.com/user-attachments/assets/144ee368-9e2a-4af2-a2b0-88aa3b959c44)
 
 ---
