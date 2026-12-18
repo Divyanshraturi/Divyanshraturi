@@ -107,6 +107,14 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
+
+### 🦖 Divyansh Raturi
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/praveenscience/praveenscience/master/dino.gif" alt="Divyansh Raturi Dino" width="100%" />
+</p>
+
+---
 ## 🚀 PROJECT LAB
 
 <div align="center">
