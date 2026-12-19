@@ -59,23 +59,23 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-## ⚡ CURRENT OPERATIONS
+## CURRENT OPERATIONS
 
 <img align="right" width="260" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" />
 
-- 🎓 First-year B.Tech CSE student.
-- 🧠 Strengthening DSA and mathematical foundations.
-- 💻 Building projects with Java, Python and Web Technologies.
-- 🤖 Exploring Generative AI, LLMs and Agentic AI.
-- 🌍 Preparing for open-source contributions and GSoC.
-- 🏆 Exploring hackathons and innovative product development.
-- 🔬 Working towards becoming an AI researcher.
+-  First-year B.Tech CSE student.
+-  Strengthening DSA and mathematical foundations.
+-  Building projects with Java, Python and Web Technologies.
+-  Exploring Generative AI, LLMs and Agentic AI.
+-  Preparing for open-source contributions and GSoC.
+-  Exploring hackathons and innovative product development.
+-  Working towards becoming an AI researcher.
 
 <br clear="right"/>
 
 ---
 
-## 🧬 TECH ARSENAL
+##  TECH ARSENAL
 
 <div align="center">
 
@@ -95,20 +95,20 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-### 🏆 GitHub Analytics
+###  GitHub Analytics
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Divyanshraturi&theme=github_dark" width="85%" alt="Divyansh Raturi's GitHub Profile Details">
 </p>
 ---
-## 🐍 CONTRIBUTION MATRIX
+## CONTRIBUTION MATRIX
 
 ![snake](https://github.com/user-attachments/assets/144ee368-9e2a-4af2-a2b0-88aa3b959c44)
 
 ---
 
 
-### 🦖 Dino
+### Dino
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/praveenscience/praveenscience/master/dino.gif" alt="Divyansh Raturi Dino" width="100%" />
@@ -116,11 +116,11 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 
 ---
-## 🚀 PROJECT LAB
+##  PROJECT LAB
 
 <div align="center">
 
-### ⭐ MY STARRED PROJECTS
+###  MY STARRED PROJECTS
 
 <a href="https://github.com/Divyanshraturi?tab=stars">
   Explore All My Starred Repositories →
@@ -130,7 +130,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-### 🔥 Featured Projects
+###  Featured Projects
 
 | Project | Description |
 |---|---|
@@ -150,7 +150,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-## 🧠 MY OPERATING SYSTEM
+##  MY OPERATING SYSTEM
 
 | Parameter | Configuration |
 |:---|:---|
@@ -164,7 +164,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-<h2 align="center">⚡ AI TOOLS I USE</h2>
+<h2 align="center"> AI TOOLS I USE</h2>
 
 <p align="center">
   <a href="https://chatgpt.com/">
@@ -185,7 +185,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-## 🎯 THE LONG-TERM MISSION
+##  THE LONG-TERM MISSION
 
 <div align="center">
 
@@ -204,7 +204,7 @@ i want oin hindi text
 ---
 
 
-## 🤝 CONNECT WITH ME
+##  CONNECT WITH ME
 
 <div align="center">
 
