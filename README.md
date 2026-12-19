@@ -168,10 +168,18 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 <h2 align="center">⚡ AI TOOLS I USE</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Perplexity-000000?style=for-the-badge&logo=perplexity&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-000000?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <a href="https://chatgpt.com/">
+    <img src="https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+  </a>
+  <a href="https://claude.ai/">
+    <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude"/>
+  </a>
+  <a href="https://www.perplexity.ai/">
+    <img src="https://img.shields.io/badge/Perplexity-000000?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity"/>
+  </a>
+  <a href="https://gemini.google.com/">
+    <img src="https://img.shields.io/badge/Gemini-000000?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  </a>
 </p>
 
 
