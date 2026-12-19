@@ -64,11 +64,11 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 <img align="right" width="260" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" />
 
 -  First-year B.Tech CSE student.
--  Strengthening DSA and mathematical foundations.
+-  DSA and mathematical foundations.
 -  Building projects with Java, Python and Web Technologies.
 -  Exploring Generative AI, LLMs and Agentic AI.
--  Preparing for open-source contributions and GSoC.
--  Exploring hackathons and innovative product development.
+-  Open-source contributions.
+-  Hackathons and innovative product development.
 -  Working towards becoming an AI researcher.
 
 <br clear="right"/>
