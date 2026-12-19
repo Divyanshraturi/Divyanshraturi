@@ -168,7 +168,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 <p align="center">
   <a href="https://chatgpt.com/">
-    <img src="https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+    <img src="https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge" alt="ChatGPT"/>
   </a>
   <a href="https://claude.ai/">
     <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude"/>
