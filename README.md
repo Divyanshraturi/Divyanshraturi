@@ -165,13 +165,15 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 ---
 
 
-<div align="center">
+<h2 align="center">⚡ AI TOOLS I USE</h2>
 
-## AI TOOLS I USE
+<p align="center">
+  <img src="https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-000000?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Perplexity-000000?style=for-the-badge&logo=perplexity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-000000?style=for-the-badge&logo=googlegemini&logoColor=white" />
+</p>
 
-<img src="./ai-tools.svg" width="100%" alt="AI tools"/>
-
-</div>
 
 ---
 
