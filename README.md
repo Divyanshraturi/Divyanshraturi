@@ -79,15 +79,15 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 <div align="center">
 
-### PROGRAMMING LANGUAGES
+## PROGRAMMING LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" />
 
-### WEB DEVELOPMENT
+## WEB DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
 
-### DEVELOPER TOOLS
+## DEVELOPER TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
 
@@ -95,7 +95,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-###  GitHub Analytics
+##  GitHub Analytics
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Divyanshraturi&theme=github_dark" width="85%" alt="Divyansh Raturi's GitHub Profile Details">
@@ -108,7 +108,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 ---
 
 
-### Dino
+## Dino
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/praveenscience/praveenscience/master/dino.gif" alt="Divyansh Raturi Dino" width="100%" />
@@ -120,7 +120,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 <div align="center">
 
-###  MY STARRED PROJECTS
+##  MY STARRED PROJECTS
 
 <a href="https://github.com/Divyanshraturi?tab=stars">
   Explore All My Starred Repositories →
@@ -185,7 +185,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
-##  THE LONG-TERM MISSION
+##  THE LONG-TERM VISION 
 
 <div align="center">
 
@@ -204,7 +204,7 @@ i want oin hindi text
 ---
 
 
-##  CONNECT WITH ME
+## I AM IN 
 
 <div align="center">
 
@@ -230,7 +230,7 @@ i want oin hindi text
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:00D9FF,50:8B5CF6,100:050816&height=120&section=footer&animation=twinkling" width="100%" />
 
-<sub>BUILD ✳ LEARN ✳ EXPERIMENT ✳ REPEAT</sub>
+
 
 </div>
 
