@@ -235,3 +235,13 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 </div>
 
+
+$ whoami
+
+Name: Divyansh Raturi
+Role: Student & Developer
+Interests: AI | HFT | Systems
+Status: Constantly Learning
+
+$ echo "Building beyond tutorials."
+
