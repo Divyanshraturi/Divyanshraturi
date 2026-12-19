@@ -144,7 +144,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 <div align="center">
 
-**Ideas → Experiments → Projects → Impact**
+
 
 </div>
 
@@ -204,7 +204,7 @@ i want oin hindi text
 ---
 
 
-## I AM IN 
+## FIND ME IN  
 
 <div align="center">
 
@@ -223,7 +223,7 @@ i want oin hindi text
 
   <br/><br/>
 
-  **Let's connect, collaborate, and build something impactful.**
+  
 
 </div>
 
