@@ -168,10 +168,11 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 <h2 align="center">⚡ AI TOOLS I USE</h2>
 
 <p align="center">
-  
-<a href="https://chatgpt.com/">
-  <img src="https://cdn.simpleicons.org/openai/FFFFFF"
-       height="28"
+
+    <a href="https://chatgpt.com/">
+  <img src="./assets/chatgpt.png"
+       width="35"
+       height="35"
        alt="ChatGPT"/>
 </a>
 
