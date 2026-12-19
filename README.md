@@ -169,7 +169,7 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ## AI TOOLS I USE
 
-<img src="./ai-tools.svg" width="100%" alt="AI tools animation"/>
+<img src="./ai-tools.svg" width="100%" alt="AI tools"/>
 
 </div>
 
