@@ -164,6 +164,17 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ---
 
+
+<div align="center">
+
+## AI TOOLS I USE
+
+<img src="./ai-tools.svg" width="100%" alt="AI tools animation"/>
+
+</div>
+
+---
+
 ## 🎯 THE LONG-TERM MISSION
 
 <div align="center">
