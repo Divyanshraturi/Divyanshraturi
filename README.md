@@ -194,13 +194,13 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 </div>
 
 
-i want oin hindi text
 - Want to Become an AI researcher.
 - Develop deep expertise in Computer Science and Mathematics.
 - Contribute to impactful open-source projects.
 - Build products that solve real-world problems.
 - Want to pursue research opportunities in AI/ML.
-
+- High-Frequency Trading
+- Quantitative Finance
 ---
 
 
