@@ -45,22 +45,6 @@ class DivyanshRaturi:
 
 me = DivyanshRaturi()
 ```
-
-
-
----
-
-
-I'm a Computer Science student fascinated by the intersection of **Artificial Intelligence, Mathematics, and Technology**.
-
-I enjoy solving problems, experimenting with new ideas, and building projects that turn concepts into reality.
-
-My long-term mission is to contribute to cutting-edge AI research and help shape the next generation of intelligent systems.
-
-**I don't just want to use technology. I want to understand it, build it, and push its boundaries.**
-
-<br clear="right"/>
-
 ---
 
 ## CURRENT OPERATIONS
