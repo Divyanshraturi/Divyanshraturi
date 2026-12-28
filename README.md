@@ -61,8 +61,9 @@ My long-term mission is to contribute to cutting-edge AI research and help shape
 
 ## CURRENT OPERATIONS
 
-<img align="right" width="260" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" />
-
+<p align="center">
+  <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="500" />
+</p>
 -  First-year B.Tech CSE student.
 -  DSA and mathematical foundations.
 -  Building projects with Java, Python and Web Technologies.
