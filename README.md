@@ -20,7 +20,9 @@ Theme: Cyberpunk / AI Research / Neon
 
 ---
 
-<img align="right" width="300" src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/coder.gif" />
+
+**Note:** GitHub README sanitizes some HTML/CSS styling, so `margin-top` may not work reliably. `align="right"` is the important part.
+
 
 ## `> WHOAMI`
 
