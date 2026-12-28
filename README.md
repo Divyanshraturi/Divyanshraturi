@@ -46,7 +46,7 @@ class DivyanshRaturi:
 me = DivyanshRaturi()
 ```
 
-image in right side center
+
 
 ---
 
