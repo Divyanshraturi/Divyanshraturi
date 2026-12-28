@@ -21,8 +21,7 @@ Theme: Cyberpunk / AI Research / Neon
 ---
 
 
-**Note:** GitHub README sanitizes some HTML/CSS styling, so `margin-top` may not work reliably. `align="right"` is the important part.
-
+<img align="right" width="300" src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/coder.gif" />
 
 ## `> WHOAMI`
 
@@ -47,7 +46,8 @@ class DivyanshRaturi:
         return "Turning curiosity into innovation."
 
 me = DivyanshRaturi()
-```
+
+
 
 I'm a Computer Science student fascinated by the intersection of **Artificial Intelligence, Mathematics, and Technology**.
 
