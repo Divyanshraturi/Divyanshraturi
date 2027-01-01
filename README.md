@@ -2,7 +2,7 @@
 <!--               
 DIVYANSH RATURI | GITHUB PROFILE                        
 Theme: Cyberpunk / AI Research / Neon                           
--->             
+-->              
         
 <div align="center">       
   
