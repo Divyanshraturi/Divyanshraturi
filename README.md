@@ -4,7 +4,7 @@ DIVYANSH RATURI | GITHUB PROFILE
 Theme: Cyberpunk / AI Research / Neon                       
 -->           
        
-<div align="center">      
+<div align="center">       
   
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:30106B,75:00D9FF,100:050816&height=220&section=header&text=DIVYANSH%20RATURI&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20WITH%20CODE&descSize=15&descAlignY=60&animation=twinkling" />
 
